@@ -48,4 +48,5 @@ Arrow Escape is an interactive puzzle game where players guide arrows out of a c
 v1.0.0 – Initial Release
 
 ## 👩‍💻 Author
-Developed as an independent game development project.
+**Asmitha Mohan Raj**
+
